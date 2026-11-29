@@ -6,15 +6,15 @@
   },
   "cards": {
     "historycompare": {
-      "copyTextSha256": "822fda4f178f4ee7e27c1171845fe9943d5426a61e61f30c2c2f2bc7da864334",
+      "copyTextSha256": "6ce1ab4694500a596a72a9d91bf5b499f0d76feb2189839b8d92fc0d6a722e86",
       "sourceTextSha256": "c92570fd929402e298846e2e3dfb3445fe6bc7456993000e579ca5dd6fb33ec4"
     },
     "housingstory": {
-      "copyTextSha256": "3bb2443ae11d7ba95038b4a18a9a40fcc8662d1fb8407d9d6746f4f004232f19",
+      "copyTextSha256": "6f6b1a4010bfa737fa9de2070f5cf097b620c2223e1aacfbce307b7babdfb3fe",
       "sourceTextSha256": "458d5921165e14b4f1f02576df32665a45934273d6c0a008cd095f56bcc68ae9"
     },
     "realestate": {
-      "copyTextSha256": "a094db5be9b78b4a0ce7dc134882807c1142c529ef0b5eeb1a631d868450fb5a",
+      "copyTextSha256": "b7ff2ea24536415c9bcd7c28ebaa48e004b0b16495a868ab6a4874066a6b51ac",
       "sourceTextSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
   },
@@ -25,11 +25,11 @@
     "prices": true,
     "story": true
   },
-  "generatedAtUtc": "2026-11-28T17:11:30.099582+00:00",
-  "headSha": "3e7d4860537eb7e60e43492db4da14d109336b57",
-  "reportArtifact": "history-validation-46168496017",
-  "reportSha256": "146e19fa0bd5e5215053b115e08a92f32e66951ab8f2859b00399ca9fd747193",
-  "runId": "46168496017",
+  "generatedAtUtc": "2026-11-29T02:30:17.345999+00:00",
+  "headSha": "1316be5a549f7f65890c71ca9d25a2c8345866c4",
+  "reportArtifact": "history-validation-46215450739",
+  "reportSha256": "fcb091896a2ca279ca7acffdaaa7b361cef36c06cea4575bd8262e0e3f984128",
+  "runId": "46215450739",
   "schemaVersion": 1,
   "status": "passed"
 }
